@@ -11,26 +11,26 @@
 class Greenbelay < Formula
   desc "A guard for Claude Code's tool calls"
   homepage "https://github.com/greenharness/greenbelay"
-  version "6.18.3"
+  version "6.18.4"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greenbelay/releases/download/v6.18.3/greenbelay-6.18.3-aarch64-apple-darwin.tar.gz"
-      sha256 "c1db6da0401a0ecdeb2e3d7d6eec10644b09245f432b8c24ee604a2fcc1dd2fd"
+      url "https://github.com/greenharness/greenbelay/releases/download/v6.18.4/greenbelay-6.18.4-aarch64-apple-darwin.tar.gz"
+      sha256 "84fd0bc7b58d0048d46117c225ddd82ccbe3727e311374352dc0997cd2529568"
     else
-      url "https://github.com/greenharness/greenbelay/releases/download/v6.18.3/greenbelay-6.18.3-x86_64-apple-darwin.tar.gz"
-      sha256 "e0819a0048c02e3dd568eb68e94d4f0ace449d641b0ab5c9bf0339869ede24b9"
+      url "https://github.com/greenharness/greenbelay/releases/download/v6.18.4/greenbelay-6.18.4-x86_64-apple-darwin.tar.gz"
+      sha256 "c1886328e2087daaea21292f5873087a5b60f0ed3157ee6d911beae8c7cc18df"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greenbelay/releases/download/v6.18.3/greenbelay-6.18.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8d4376f254509800402694a1f3d5b3ae9d154cf31ccaab32e9879e24801ade5f"
+      url "https://github.com/greenharness/greenbelay/releases/download/v6.18.4/greenbelay-6.18.4-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "aae33012381fc12fcd5a7accc0c5a0e4725aef00e4d1389251ca6a2f5eee8d98"
     else
-      url "https://github.com/greenharness/greenbelay/releases/download/v6.18.3/greenbelay-6.18.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "18881f5f3826041c18cac85febb1461c54cb5212c283358955f6fa46294b0ba5"
+      url "https://github.com/greenharness/greenbelay/releases/download/v6.18.4/greenbelay-6.18.4-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "fe93031317af3a305a5b44ca4f07f69aa32829bf2861df8afae626d889508567"
     end
   end
 
