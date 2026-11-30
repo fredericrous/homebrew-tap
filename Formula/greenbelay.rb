@@ -11,26 +11,26 @@
 class Greenbelay < Formula
   desc "A guard for Claude Code's tool calls"
   homepage "https://github.com/greenharness/greenbelay"
-  version "6.19.0"
+  version "6.20.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greenbelay/releases/download/v6.19.0/greenbelay-6.19.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7eec0b458464f667c3a154213a6b93d2f73bef4fe8e7a4340dc71cfc2f0ede4c"
+      url "https://github.com/greenharness/greenbelay/releases/download/v6.20.0/greenbelay-6.20.0-aarch64-apple-darwin.tar.gz"
+      sha256 "a550a4db649c3a8fd9c6fcac6c31d68be03193402ae1ea0b9e1be34ed43c4c59"
     else
-      url "https://github.com/greenharness/greenbelay/releases/download/v6.19.0/greenbelay-6.19.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e737817114e67a2c333134985d5369fba0160d4a78e2add719be4c4653434bc8"
+      url "https://github.com/greenharness/greenbelay/releases/download/v6.20.0/greenbelay-6.20.0-x86_64-apple-darwin.tar.gz"
+      sha256 "2e4a3b9365cfe28a82d68468c88b1e0e52f14b442d50fa81a7bff5c243c8c94a"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greenbelay/releases/download/v6.19.0/greenbelay-6.19.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a8aa0a17ea4020026d21d362bd6fb276c5e68134fbba8f8d668ad784b2c110c7"
+      url "https://github.com/greenharness/greenbelay/releases/download/v6.20.0/greenbelay-6.20.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "04d09eea6a372173ec4c5d397148fe989223c653d6bc6785a944ec88522f4fa0"
     else
-      url "https://github.com/greenharness/greenbelay/releases/download/v6.19.0/greenbelay-6.19.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "dafd0973c8bf06457ff7452bb373c295bb167d7dad94068ac249f0206ac6ca97"
+      url "https://github.com/greenharness/greenbelay/releases/download/v6.20.0/greenbelay-6.20.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8a5a38a5d3f406b69e6717458794eb9abef559c95cc1570c5fb3f8c959e0e2b7"
     end
   end
 
@@ -39,7 +39,7 @@ class Greenbelay < Formula
   end
 
   def refusing_by_default
-    %w[ask-unopened-page block-reinstate pipe-to-tail pkill-option-after-pattern plan-phases-open plan-review-panel suppressions-override workspace-root-write]
+    %w[ask-unopened-page block-reinstate pipe-to-tail pkill-option-after-pattern plan-phases-open plan-review-panel suppressions-override survey-trimmed workspace-root-write]
   end
 
   def caveats
