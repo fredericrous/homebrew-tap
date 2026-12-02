@@ -13,26 +13,26 @@
 class Greengate < Formula
   desc "Git hooks that catch the bad commit before it exists"
   homepage "https://github.com/greenharness/greengate"
-  version "6.2.0"
+  version "6.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greengate/releases/download/v6.2.0/greengate-6.2.0-aarch64-apple-darwin.tar.gz"
-      sha256 "7163b32c4b48eb7cc118fc18815b627557b5c416a2eb9643e78af2bd491c20c7"
+      url "https://github.com/greenharness/greengate/releases/download/v6.3.1/greengate-6.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "dedbd5cad3956c24b6b6c20854785ac503d0a507e551a01105322de01885c4f4"
     else
-      url "https://github.com/greenharness/greengate/releases/download/v6.2.0/greengate-6.2.0-x86_64-apple-darwin.tar.gz"
-      sha256 "e09275451241a6de5f485a6ace35903dcce52c1b7064d05d43eaba5da4f7d1a1"
+      url "https://github.com/greenharness/greengate/releases/download/v6.3.1/greengate-6.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "aed4d7b25aa3a53c91cec663661f921ad4ce2f1d7440c32f4d5a5f534f2328ab"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greengate/releases/download/v6.2.0/greengate-6.2.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "b78c024748dbe42f4e7741f76494ed8cb93ca839d97716cffd50ffc3a169bea7"
+      url "https://github.com/greenharness/greengate/releases/download/v6.3.1/greengate-6.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "7c1fafa0585e128501ae2f8ec5859339a1e137503543c17b685077b234c066b6"
     else
-      url "https://github.com/greenharness/greengate/releases/download/v6.2.0/greengate-6.2.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "43cbb15eb2cd77405bc6333f2102e6263b79245b548f80065d400666db3b4c90"
+      url "https://github.com/greenharness/greengate/releases/download/v6.3.1/greengate-6.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "80c18ad06708ff63fa44e10db52bfdfa32a9b7c5a5696e17508993b2bb9e7673"
     end
   end
 
