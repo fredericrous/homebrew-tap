@@ -11,26 +11,26 @@
 class Greentopo < Formula
   desc "The current architecture decision for a key, as a typed answer"
   homepage "https://github.com/greenharness/greentopo"
-  version "3.0.1"
+  version "3.1.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greentopo/releases/download/v3.0.1/greentopo-3.0.1-aarch64-apple-darwin.tar.gz"
-      sha256 "4e594b6d852eab2df4f94b18fceafbc33486bdab6ee71e90f4a0118905591679"
+      url "https://github.com/greenharness/greentopo/releases/download/v3.1.0/greentopo-3.1.0-aarch64-apple-darwin.tar.gz"
+      sha256 "219f621857dff09308d368c63ee81a790d6011f89f4b19eabafb2d043588f97b"
     else
-      url "https://github.com/greenharness/greentopo/releases/download/v3.0.1/greentopo-3.0.1-x86_64-apple-darwin.tar.gz"
-      sha256 "0d1f860a6d9ec69790851e90a529ec839e8e334e0f1b8e5fdc202843e947fc11"
+      url "https://github.com/greenharness/greentopo/releases/download/v3.1.0/greentopo-3.1.0-x86_64-apple-darwin.tar.gz"
+      sha256 "6cc239ff2b2ccbce3f5429e2d4fd90c70b8c2c64ac8ec5a49badb8a340c650c1"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greentopo/releases/download/v3.0.1/greentopo-3.0.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "a79b22c0478102381b31aa3d5a5c0f9625f3f3bcd602e93932468b11afe2b610"
+      url "https://github.com/greenharness/greentopo/releases/download/v3.1.0/greentopo-3.1.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d5c6e5c8c07639890bcfe1d0a13cf8dc0f8634fdd062c2c92b0188a3a2e90a34"
     else
-      url "https://github.com/greenharness/greentopo/releases/download/v3.0.1/greentopo-3.0.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "736b05a1ce96e0def504e6643fa9aaebfb700daf39f09b6139debd7059a9fc7d"
+      url "https://github.com/greenharness/greentopo/releases/download/v3.1.0/greentopo-3.1.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "48f2739a0255cb1c0978482833a2f17da1228e47d439d3a590c25cc4cd7f056a"
     end
   end
 
