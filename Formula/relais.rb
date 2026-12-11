@@ -11,26 +11,26 @@
 class Relais < Formula
   desc "Coding-agent execution companion: routing, context, verification, accounting"
   homepage "https://github.com/fredericrous/relais"
-  version "0.107.0"
+  version "0.108.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/fredericrous/relais/releases/download/v0.107.0/relais-0.107.0-aarch64-apple-darwin.tar.gz"
-      sha256 "48cf5531af0808484d97e21c875d71e0ebb7b286767670d52d16e8030fea88d1"
+      url "https://github.com/fredericrous/relais/releases/download/v0.108.0/relais-0.108.0-aarch64-apple-darwin.tar.gz"
+      sha256 "17970785a3cac49ae4c8b2f885bdbea84c6b41c6ffb659671732ae24ed949ad0"
     else
-      url "https://github.com/fredericrous/relais/releases/download/v0.107.0/relais-0.107.0-x86_64-apple-darwin.tar.gz"
-      sha256 "7001e7ceda4e19e1b5486090bb851fa42bfce351cd9f4b65da0f81098dd3bb56"
+      url "https://github.com/fredericrous/relais/releases/download/v0.108.0/relais-0.108.0-x86_64-apple-darwin.tar.gz"
+      sha256 "77880bd0c2aecfc39018d581b745e9e783ab2b9d51f9e2e22a3277df074eac6d"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/fredericrous/relais/releases/download/v0.107.0/relais-0.107.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8797326266087c72e9875375d0d57f5a41f22652a8b03e3b6955439c91d3a4f5"
+      url "https://github.com/fredericrous/relais/releases/download/v0.108.0/relais-0.108.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "f518190f6effd2fdffc38bca43a728edd5f24b1ed90acc45ab19ef4cdbe9eb3d"
     else
-      url "https://github.com/fredericrous/relais/releases/download/v0.107.0/relais-0.107.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "f84639214e8898fee98896b82dac0edb0b5f46c61174c553ae8a08b79bdd551d"
+      url "https://github.com/fredericrous/relais/releases/download/v0.108.0/relais-0.108.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5a47b7582921b8dcdb7dbd7a694006bd3952f09a8db64885ff3589697539cbb0"
     end
   end
 
