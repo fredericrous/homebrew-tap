@@ -8,26 +8,26 @@
 class Grh < Formula
   desc "Install, audit and remove the Green Harness parts"
   homepage "https://github.com/greenharness/grh"
-  version "0.16.21"
+  version "0.16.22"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/grh/releases/download/v0.16.21/grh-0.16.21-aarch64-apple-darwin.tar.gz"
-      sha256 "d41ae6e9b80fd57d2869f9ad9a1a6c089dd791abe2ea84842e857d5626af623f"
+      url "https://github.com/greenharness/grh/releases/download/v0.16.22/grh-0.16.22-aarch64-apple-darwin.tar.gz"
+      sha256 "db86a0a1fceaecf4ff1409918491cb879191f4bb0273fa80ccec6eafde1b3756"
     else
-      url "https://github.com/greenharness/grh/releases/download/v0.16.21/grh-0.16.21-x86_64-apple-darwin.tar.gz"
-      sha256 "1dba6d9bd114688f9e211729429f5bf9bde97e382b7ae1a32336b7c8a1d02081"
+      url "https://github.com/greenharness/grh/releases/download/v0.16.22/grh-0.16.22-x86_64-apple-darwin.tar.gz"
+      sha256 "328439a38992b8fa8de02ae8aedb9fe6a6f224c9a9a1a6da07ab901d5f19d8cc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/grh/releases/download/v0.16.21/grh-0.16.21-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1d33bb740f97229ed242b2488acc7a3a6952cdb3d0d1a51980a4ae3156b87977"
+      url "https://github.com/greenharness/grh/releases/download/v0.16.22/grh-0.16.22-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "043926f773841c3075467b34ed073501d605a94fed2e69417a86068268e94600"
     else
-      url "https://github.com/greenharness/grh/releases/download/v0.16.21/grh-0.16.21-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ac2dc5d2042b62a6fc6dc38ff7dd8617244c6a4e93ff27123d9e378054fec3c9"
+      url "https://github.com/greenharness/grh/releases/download/v0.16.22/grh-0.16.22-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "127b0fc2ce1e229e272a9788a63dd4fe7ae6d470df238fe03f8d4dfad2e0193f"
     end
   end
 
