@@ -14,28 +14,28 @@
 class Greenlift < Formula
   desc "Coding-agent execution companion: routing, context, verification, accounting"
   homepage "https://github.com/greenharness/greenlift"
-  version "0.126.2"
+  version "0.127.0"
   license "MIT"
 
   conflicts_with "relais", because: "both install a relais binary"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greenlift/releases/download/v0.126.2/greenlift-0.126.2-aarch64-apple-darwin.tar.gz"
-      sha256 "0d2fbaf12452785511cf6606089c158a57c2cbc9cef7e3eb3f228b7867e5bc56"
+      url "https://github.com/greenharness/greenlift/releases/download/v0.127.0/greenlift-0.127.0-aarch64-apple-darwin.tar.gz"
+      sha256 "84389b597cce954e06899fc8a4024d31626cdd4aad08e167f120059e2fca9bb3"
     else
-      url "https://github.com/greenharness/greenlift/releases/download/v0.126.2/greenlift-0.126.2-x86_64-apple-darwin.tar.gz"
-      sha256 "db952c96904f384153185db7077d37f563f86a6beca609768fc869ad1ea133dc"
+      url "https://github.com/greenharness/greenlift/releases/download/v0.127.0/greenlift-0.127.0-x86_64-apple-darwin.tar.gz"
+      sha256 "9cf5f7a2be323a7b64e8c2424a87f24cd14d1512e4b763fdce682ac940aab6ac"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greenlift/releases/download/v0.126.2/greenlift-0.126.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "42bd44ace5d094e61de73dca23e734c2ab4052f5a746ba8406b8f6b3230cdb3c"
+      url "https://github.com/greenharness/greenlift/releases/download/v0.127.0/greenlift-0.127.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "74c7651e7fc13fe1888fa0859e70cf5cdacac1c4af9957d59115f290ce4c07e8"
     else
-      url "https://github.com/greenharness/greenlift/releases/download/v0.126.2/greenlift-0.126.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "4c82ad32aabc65b665c765a435272c0d8bc3454cd50c69f916fa2020c87ad0c7"
+      url "https://github.com/greenharness/greenlift/releases/download/v0.127.0/greenlift-0.127.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5eb281a59b46443be7b98ca7105edc03cf6550cbbc521afca6905b3b9f5a961e"
     end
   end
 
