@@ -1,28 +1,28 @@
 class Greenspotter < Formula
   desc "Checks a tree against the decided code rules a linter matches exactly, and marks candidate lines for reviewers (ADR-0044)"
   homepage "https://github.com/greenharness/greenspotter"
-  version "0.26.0"
+  version "0.27.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/greenharness/greenspotter/releases/download/v0.26.0/greenspotter-0.26.0-aarch64-apple-darwin.tar.gz"
-      sha256 "f2a8fe9f3aa0844105c805a450b3c664b87eb70261f4f4fb80e4f09e61775546"
+      url "https://github.com/greenharness/greenspotter/releases/download/v0.27.0/greenspotter-0.27.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8efff0966473e068ce7db60b65701ed3f71c8ea43117360100ef16b9ccee091e"
     end
     on_intel do
-      url "https://github.com/greenharness/greenspotter/releases/download/v0.26.0/greenspotter-0.26.0-x86_64-apple-darwin.tar.gz"
-      sha256 "4f5c5711f6c20e9d88851452e5e338b9d8866a9546303219665e1bbe5df6a39c"
+      url "https://github.com/greenharness/greenspotter/releases/download/v0.27.0/greenspotter-0.27.0-x86_64-apple-darwin.tar.gz"
+      sha256 "0aa7aa3551bd471d3e76d4b513702f5bb09913e726f8b233724e293d29f5d883"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/greenharness/greenspotter/releases/download/v0.26.0/greenspotter-0.26.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "3d6a5eb3eaa577667955f1cfcac68f1e9e0edc0d3c7fbea6930ad9d8f775be46"
+      url "https://github.com/greenharness/greenspotter/releases/download/v0.27.0/greenspotter-0.27.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4eef19e83d410e219bd36099d26b57d0664c3df1972fc80675dd9645a510c443"
     end
     on_intel do
-      url "https://github.com/greenharness/greenspotter/releases/download/v0.26.0/greenspotter-0.26.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "fe87f42c5cf7fd20bfe4d39ed0443dbfa37135bf0e39f31ab80b7cf68ab107ef"
+      url "https://github.com/greenharness/greenspotter/releases/download/v0.27.0/greenspotter-0.27.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "50a0b0421456dbd63c58c402c83d55169fea0b9f52bba77e29898a2d5da7d7ab"
     end
   end
 
