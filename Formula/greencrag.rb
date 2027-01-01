@@ -10,26 +10,26 @@
 class Greencrag < Formula
   desc "Lint and query a repository's features/*.md feature map"
   homepage "https://github.com/greenharness/greencrag"
-  version "0.1.0"
+  version "0.1.2"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greencrag/releases/download/v0.1.0/greencrag-0.1.0-aarch64-apple-darwin.tar.gz"
-      sha256 "c0ff5d2d283d83c0226660e91505982c772e814ccdd31c32ec8e1c00300f84e3"
+      url "https://github.com/greenharness/greencrag/releases/download/v0.1.2/greencrag-0.1.2-aarch64-apple-darwin.tar.gz"
+      sha256 "1189f721d390ac3d4e2c79ed6db356a3762702cf0be74d3a64f5336449ef95dc"
     else
-      url "https://github.com/greenharness/greencrag/releases/download/v0.1.0/greencrag-0.1.0-x86_64-apple-darwin.tar.gz"
-      sha256 "fea323dec1b655c543697b5be8ee77a49697e6f698a812f2ff7b20c9feff6c38"
+      url "https://github.com/greenharness/greencrag/releases/download/v0.1.2/greencrag-0.1.2-x86_64-apple-darwin.tar.gz"
+      sha256 "03bad8d8dd94ce172e7314ac8df674063f62ba14495e604cf2788040eeb5ed76"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/greenharness/greencrag/releases/download/v0.1.0/greencrag-0.1.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "7196a307e7d3269ce544a997af3cfca946293c7fa3865f88dda085883aa79b44"
+      url "https://github.com/greenharness/greencrag/releases/download/v0.1.2/greencrag-0.1.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0bad9b679ab3fe4155e359c0b940a7921b61b6a19d09de540f0953b542a7dcaf"
     else
-      url "https://github.com/greenharness/greencrag/releases/download/v0.1.0/greencrag-0.1.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "46f21b84e37468c330649f2d3db5dcebf3076facb94deb371c2cf05e1c2c5a55"
+      url "https://github.com/greenharness/greencrag/releases/download/v0.1.2/greencrag-0.1.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "8b3cfc8e13562cb757b65bffc21eaef365e98521382b56e45427ec58d2cbe407"
     end
   end
 
